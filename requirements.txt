@@ -1,0 +1,30 @@
+# Core Dependencies
+
+python-multipart
+pydantic
+pydantic-settings
+
+# Computer Vision
+opencv-python
+mediapipe
+numpy
+
+# AI/ML
+openai
+
+# Utilities
+python-dotenv
+
+# Optional (for production)
+redis
+celery
+gunicorn
+
+# Development
+pytest
+pytest-asyncio
+black
+flake8
+ultralytics
+torch 
+torchvision
